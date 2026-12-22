@@ -2,3 +2,4 @@ Breast cancer is one of the most common cancers among women in India, and many p
 "Create manuscript.md with introductory paragraph on breast cancer treatment adherence study"
 Before: "Patients will be followed up for 6 months."
 After: "Patients will be followed up for 12 months to assess long-term treatment adherence."
+"Extend follow-up period in manuscript.md from 6 to 12 months to assess long-term adherence"
